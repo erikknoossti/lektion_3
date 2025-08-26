@@ -10,6 +10,6 @@ public class CounterController {
     @GetMapping("/counter")
     public Counter getCounter() {
 
-        return new Counter(1, 41);
+        return new Counter(1, 42);
     }
 }
